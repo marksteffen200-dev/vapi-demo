@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Voice Agent Demo</title>
+</head>
+<body style="display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
+
+<button onclick="startCall()" style="padding:20px;font-size:18px;cursor:pointer;">
+  🎧 Talk to Assignment Expert
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@vapi-ai/web/dist/index.min.js"></script>
+
+<script>
+  const vapi = new Vapi("YOUR_PUBLIC_API_KEY");
+
+  function startCall() {
+    vapi.start("YOUR_ASSISTANT_ID");
+  }
+</script>
+
+</body>
+</html>
